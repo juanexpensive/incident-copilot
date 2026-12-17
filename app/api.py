@@ -40,6 +40,6 @@ def ask(body: AskRequest, session: Session = Depends(get_session)):
     hits = search(session, body.question, get_settings().top_k)
     try:
         text = llm.answer(body.question, hits)
-    except llm.LLMNotConfigured:
-        raise HTTPException(status_code=503, detail="LLM is not configured")
+    except llm.LLMUnavailable:
+        raise HTTPException(status_code=503, detail="LLM is not available")
     return {"answer": text, "sources": [asdict(hit) for hit in hits]}

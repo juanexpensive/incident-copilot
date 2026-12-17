@@ -1,0 +1,320 @@
+[
+  {
+    "question": "Trabajo en remoto y el programa de acceso a la red de la empresa no me deja entrar, que hago?",
+    "scenario": "vpn_caida",
+    "answer": "La incidencia [#285] menciona que el problema es no poder conectar a la VPN, lo cual es similar al problema que describes. La solucion es reiniciar el servicio de acceso remoto en el servidor y probar la conexión. Por lo tanto, la solución es:\n\n[#285] Reiniciar el servicio de acceso remoto en el servidor y probar la conexión.",
+    "cited": [
+      285
+    ],
+    "all_citations_valid": true,
+    "cites_correct_scenario": true
+  },
+  {
+    "question": "Escribo mal la clave varias veces y ahora el ordenador no me deja entrar con mi usuario",
+    "scenario": "cuenta_bloqueada",
+    "answer": "La incidencia [#176] menciona que cuando se cambia la clave, el equipo se bloquea. La solución es desbloquear la cuenta y eliminar la credencial guardada en el móvil. Esta incidencia es la más relevante para tu problema.\n\nSolución: Se desbloqueó la cuenta y se elimino la credencial guardada en el móvil. #176",
+    "cited": [
+      176
+    ],
+    "all_citations_valid": true,
+    "cites_correct_scenario": true
+  },
+  {
+    "question": "No me acuerdo de la clave de la pagina de recibos y el email de recuperacion no llega",
+    "scenario": "contrasena_olvidada",
+    "answer": "La incidencia [#371] se relaciona con el problema. La solución es restablecer la contraseña desde el panel de administración y enviar una temporal. Tiempo de resolucion: 78 minutos.",
+    "cited": [
+      371
+    ],
+    "all_citations_valid": true,
+    "cites_correct_scenario": true
+  },
+  {
+    "question": "Entra alguien nuevo en la empresa, que hay que preparar para que pueda trabajar?",
+    "scenario": "alta_usuario",
+    "answer": "La solución es crear el usuario, el buzon y asignar los grupos de su departamento. Esta solución se encuentra en las incidencias [#2], [#244], [#327], [#34] y [#366].",
+    "cited": [
+      2,
+      34,
+      244,
+      327,
+      366
+    ],
+    "all_citations_valid": true,
+    "cites_correct_scenario": true
+  },
+  {
+    "question": "Mando a imprimir y no sale nada, los papeles se quedan esperando",
+    "scenario": "impresora_atasco",
+    "answer": "La incidencia [#124] y [#102] relacionadas con el problema de que los documentos se quedan en cola y no salen por la impresora son las que se aplican. La solución es reiniciar el servicio de cola de impresión y limpiar los trabajos atascados.",
+    "cited": [
+      102,
+      124
+    ],
+    "all_citations_valid": true,
+    "cites_correct_scenario": true
+  },
+  {
+    "question": "Las pegatinas del almacen se imprimen sin texto",
+    "scenario": "impresora_etiquetas",
+    "answer": "No hay incidencias relacionadas con el problema de las pegatinas del almacen imprimiéndose sin texto.",
+    "cited": [],
+    "all_citations_valid": false,
+    "cites_correct_scenario": false
+  },
+  {
+    "question": "El ERP me dice que alguien mas tiene abierto el documento y no puedo guardar los cambios",
+    "scenario": "navision_bloqueo",
+    "answer": "No hay informacion suficiente.",
+    "cited": [],
+    "all_citations_valid": false,
+    "cites_correct_scenario": false
+  },
+  {
+    "question": "Un companero no puede ver la opcion de compras en el programa de gestion, le sale falta de autorizacion",
+    "scenario": "navision_permisos",
+    "answer": "La incidencia [#5] afecta al mismo problema, ya que el usuario no ve el menu de compras y se solucionó actualizando el perfil de la empresa y los permisos del usuario. La solución es: #5.",
+    "cited": [
+      5
+    ],
+    "all_citations_valid": true,
+    "cites_correct_scenario": true
+  },
+  {
+    "question": "No puedo mandar emails porque dice que he superado el espacio asignado",
+    "scenario": "correo_buzon_lleno",
+    "answer": "La problemática es común en el buzon de correo lleno en Outlook. Las incidencias relacionadas son:\n\n[#489] Se archivaron los correos antiguos y se amplió la cuota del buzon.  \n[#126] Se vació la carpeta de elementos eliminados y se activó el archivado automatico.  \n[#123] Se vació la carpeta de elementos eliminados y se activó el archivado automatico.  \n[#76] Se vació la carpeta de elementos eliminados y se activó el archivado automatico.  \n\nNo hay informacion suficiente sobre el problema del servidor de archivos.",
+    "cited": [
+      76,
+      123,
+      126,
+      489
+    ],
+    "all_citations_valid": true,
+    "cites_correct_scenario": true
+  },
+  {
+    "question": "Un cliente dice que me manda mails y no los veo, estan en la carpeta de no deseados",
+    "scenario": "correo_spam",
+    "answer": "No hay informacion suficiente.",
+    "cited": [],
+    "all_citations_valid": false,
+    "cites_correct_scenario": false
+  },
+  {
+    "question": "Internet por cable va bien pero en la nave la conexion sin cables es muy mala",
+    "scenario": "wifi_lento",
+    "answer": "No hay informacion suficiente.",
+    "cited": [],
+    "all_citations_valid": false,
+    "cites_correct_scenario": false
+  },
+  {
+    "question": "Mi equipo tarda un monton en encender y se arrastra todo el dia",
+    "scenario": "pc_lento",
+    "answer": "La incidencia [#473] y [#494] relacionan el problema de un equipo muy lento y que se arrastra todo el día. La solución es desactivar programas de inicio innecesarios y sustituir el disco por un SSD.",
+    "cited": [
+      473,
+      494
+    ],
+    "all_citations_valid": true,
+    "cites_correct_scenario": true
+  },
+  {
+    "question": "De repente se apaga el ordenador con un fondo azul y un codigo de error",
+    "scenario": "pantalla_azul",
+    "answer": "Hay incidencias relacionadas con el problema. La solución es sustituir un modulo de memoria defectuoso, ya que se detectó un error en el sistema. Las incidencias relevantes son [#155], [#398] y [#250].",
+    "cited": [
+      155,
+      250,
+      398
+    ],
+    "all_citations_valid": true,
+    "cites_correct_scenario": true
+  },
+  {
+    "question": "La imagen se va y vuelve en mi segunda pantalla",
+    "scenario": "monitor_sin_senal",
+    "answer": "No hay informacion suficiente.",
+    "cited": [],
+    "all_citations_valid": false,
+    "cites_correct_scenario": false
+  },
+  {
+    "question": "Con el aparato de mano no consigo leer los codigos de las cajas",
+    "scenario": "lector_qr",
+    "answer": "No hay informacion suficiente.",
+    "cited": [],
+    "all_citations_valid": false,
+    "cites_correct_scenario": false
+  },
+  {
+    "question": "Quiero digitalizar un papel pero el ordenador no reconoce la maquina",
+    "scenario": "escaner_no_detectado",
+    "answer": "La incidencia [#413] y [#454] relacionadas con el escaner no detectado pueden aplicarse a tu problema. La solucion es cambiar el cable USB y reinstalar el controlador del escaner. \n\nSolución: Se cambio el cable USB y se reinstalo el controlador del escaner. #413 #454",
+    "cited": [
+      413,
+      454
+    ],
+    "all_citations_valid": true,
+    "cites_correct_scenario": true
+  },
+  {
+    "question": "Hay albaranes que el programa no consigue leer automaticamente porque salen mal escaneados",
+    "scenario": "ocr_ilegible",
+    "answer": "Hay incidencias relacionadas con el problema de albaranes no reconocidos debido a escaneos mal realizados. La solución es repetir el escaneo a 300 ppp y limpiar el cristal del escaner. La incidencia [#400] y [#480] mencionan este tipo de solución.",
+    "cited": [
+      400,
+      480
+    ],
+    "all_citations_valid": true,
+    "cites_correct_scenario": true
+  },
+  {
+    "question": "En el telefono me expulsa de la aplicacion de los conductores todo el rato",
+    "scenario": "app_movil_sesion",
+    "answer": "La incidencia [#53], [#175], [#380] relacionan el problema de la app movil cierrandose sesion debido a una hora incorrecta del teléfono que provocaba el token caducado. La solución es corregir la hora del teléfono.",
+    "cited": [
+      53,
+      175,
+      380
+    ],
+    "all_citations_valid": true,
+    "cites_correct_scenario": true
+  },
+  {
+    "question": "Estoy en la carretera sin datos y no puedo ensenar mi documentacion en la aplicacion",
+    "scenario": "app_movil_offline",
+    "answer": "La incidencia [#189], [#377], [#209] y [#315] son relacionadas con el problema de que la aplicacion pide conexión para mostrar documentos ya descargados cuando no hay cobertura. La solucion es actualizar la app a la versión con modo sin conexión y volver a descargar los datos.",
+    "cited": [
+      189,
+      209,
+      315,
+      377
+    ],
+    "all_citations_valid": true,
+    "cites_correct_scenario": true
+  },
+  {
+    "question": "Esta manana no se guardo el respaldo de los datos y no hay copia reciente",
+    "scenario": "sql_backup",
+    "answer": "No hay informacion suficiente.",
+    "cited": [],
+    "all_citations_valid": false,
+    "cites_correct_scenario": false
+  },
+  {
+    "question": "El servidor compartido no deja guardar mas ficheros porque no queda sitio",
+    "scenario": "disco_lleno",
+    "answer": "La incidencia [#249] y [#16] mencionan que el servidor de archivos se ha quedado sin espacio, lo cual se relaciona con el problema descrito. La solución común es mover los datos antiguos a un almacenamiento secundario y ampliar el volumen. Por lo tanto, la solución es:\n\n#249 y #16.",
+    "cited": [
+      16,
+      249
+    ],
+    "all_citations_valid": true,
+    "cites_correct_scenario": true
+  },
+  {
+    "question": "Las pantallas de nuestro software tardan en cargar cuando hay mucha gente conectada",
+    "scenario": "api_lenta",
+    "answer": "La problemática es común y se relaciona con la API interna. La solución es agregar un índice a la tabla principal y reducir el número de consultas por petición. Esta solución se aplica a varias incidencias, incluyendo [#381], [#312], [#122], [#141] y [#92].",
+    "cited": [
+      92,
+      122,
+      141,
+      312,
+      381
+    ],
+    "all_citations_valid": true,
+    "cites_correct_scenario": true
+  },
+  {
+    "question": "Al entrar en la intranet el navegador dice que la conexion no es segura por un certificado",
+    "scenario": "certificado_caducado",
+    "answer": "La incidencia [#331], [#228], [#234], [#370] y [#139] son relacionadas con el problema de certificados caducados en la intranet. La solución común es renovar el certificado y reiniciar el sitio en IIS. No hay información suficiente para determinar el tiempo de resolución específico, pero la solución es común en todas estas incidencias.",
+    "cited": [
+      139,
+      228,
+      234,
+      331,
+      370
+    ],
+    "all_citations_valid": true,
+    "cites_correct_scenario": true
+  },
+  {
+    "question": "Ha dejado de funcionar la pagina de gestion y sale un error del servidor",
+    "scenario": "iis_error_500",
+    "answer": "La pagina de gestion ha dejado de funcionar y muestra un error del servidor. La solución es reciclar el pool de aplicaciones y corregir la cadena de conexión a la base de datos. Esta incidencia es [#328].",
+    "cited": [
+      328
+    ],
+    "all_citations_valid": true,
+    "cites_correct_scenario": true
+  },
+  {
+    "question": "Levanto el auricular de mi mesa y no suena nada",
+    "scenario": "telefono_ip",
+    "answer": "No hay incidencia relacionada con el problema.",
+    "cited": [],
+    "all_citations_valid": false,
+    "cites_correct_scenario": false
+  },
+  {
+    "question": "En la reunion online los companeros no oyen lo que digo",
+    "scenario": "teams_audio",
+    "answer": "La incidencia [#242] es relacionada con el problema. La solución es seleccionar el dispositivo de audio correcto y actualizar el controlador. El tiempo de resolución es de 103 minutos.",
+    "cited": [
+      242
+    ],
+    "all_citations_valid": true,
+    "cites_correct_scenario": true
+  },
+  {
+    "question": "La hoja de calculo que me enviaron no deja usar los automatismos",
+    "scenario": "excel_macro",
+    "answer": "No hay informacion suficiente.",
+    "cited": [],
+    "all_citations_valid": false,
+    "cites_correct_scenario": false
+  },
+  {
+    "question": "No sabemos donde esta un camion, el dispositivo de seguimiento no actualiza su ubicacion",
+    "scenario": "gps_vehiculo",
+    "answer": "La incidencia [#273] y [#134] son relacionadas con el problema de un camion sin movimiento en el mapa después de una actualizacion. La solucion es revisar la alimentacion del equipo y reconfigurar el intervalo de envio.",
+    "cited": [
+      134,
+      273
+    ],
+    "all_citations_valid": true,
+    "cites_correct_scenario": true
+  },
+  {
+    "question": "No consigo bajar la informacion de conduccion de la tarjeta del chofer",
+    "scenario": "tacografo",
+    "answer": "La incidencia [#166] menciona que el lector de la tarjeta del conductor no descarga la actividad, y la solución incluye reponer el certificado y repetir la descarga. También hay incidencias [#438], [#251], [#110], y [#269] que mencionan problemas similares, con soluciones similares (sustituir el lector y actualizar el software). \n\nSolución: Se sustituyo el lector de tarjetas y se actualizo el software de descarga. #166 #438 #251 #110 #269",
+    "cited": [
+      110,
+      166,
+      251,
+      269,
+      438
+    ],
+    "all_citations_valid": true,
+    "cites_correct_scenario": true
+  },
+  {
+    "question": "El programa de proteccion del equipo me quita un ejecutable de la empresa pensando que es un virus",
+    "scenario": "antivirus_bloqueo",
+    "answer": "La incidencia [#54], [#162], [#45], [#47] y [#268] son relacionadas con el problema de que el antivirus bloquea un ejecutable de la empresa como amenaza. La solución común es enviar el ejecutable como falso positivo y agregar una exclusión temporal. \n\nSolución: Se envió el ejecutable como falso positivo y se anadio una exclusión temporal. Tiempo de resolucion: 88 minutos ( [#268] ).",
+    "cited": [
+      45,
+      47,
+      54,
+      162,
+      268
+    ],
+    "all_citations_valid": true,
+    "cites_correct_scenario": true
+  }
+]

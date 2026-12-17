@@ -35,8 +35,10 @@ def test_ask_returns_answer_and_sources(incidents, monkeypatch):
     assert body["sources"][0]["id"] == 1
 
 
-def test_ask_without_api_key_returns_503(incidents, monkeypatch):
-    monkeypatch.setattr(llm.get_settings(), "anthropic_api_key", "")
+def test_ask_without_llm_returns_503(incidents, monkeypatch):
+    settings = llm.get_settings()
+    monkeypatch.setattr(settings, "llm_provider", "anthropic")
+    monkeypatch.setattr(settings, "anthropic_api_key", "")
 
     response = client.post("/ask", json={"question": "la vpn no conecta"})
 
