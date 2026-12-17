@@ -1,0 +1,30 @@
+{"question": "Trabajo en remoto y el programa de acceso a la red de la empresa no me deja entrar, que hago?", "scenario": "vpn_caida"}
+{"question": "Escribo mal la clave varias veces y ahora el ordenador no me deja entrar con mi usuario", "scenario": "cuenta_bloqueada"}
+{"question": "No me acuerdo de la clave de la pagina de recibos y el email de recuperacion no llega", "scenario": "contrasena_olvidada"}
+{"question": "Entra alguien nuevo en la empresa, que hay que preparar para que pueda trabajar?", "scenario": "alta_usuario"}
+{"question": "Mando a imprimir y no sale nada, los papeles se quedan esperando", "scenario": "impresora_atasco"}
+{"question": "Las pegatinas del almacen se imprimen sin texto", "scenario": "impresora_etiquetas"}
+{"question": "El ERP me dice que alguien mas tiene abierto el documento y no puedo guardar los cambios", "scenario": "navision_bloqueo"}
+{"question": "Un companero no puede ver la opcion de compras en el programa de gestion, le sale falta de autorizacion", "scenario": "navision_permisos"}
+{"question": "No puedo mandar emails porque dice que he superado el espacio asignado", "scenario": "correo_buzon_lleno"}
+{"question": "Un cliente dice que me manda mails y no los veo, estan en la carpeta de no deseados", "scenario": "correo_spam"}
+{"question": "Internet por cable va bien pero en la nave la conexion sin cables es muy mala", "scenario": "wifi_lento"}
+{"question": "Mi equipo tarda un monton en encender y se arrastra todo el dia", "scenario": "pc_lento"}
+{"question": "De repente se apaga el ordenador con un fondo azul y un codigo de error", "scenario": "pantalla_azul"}
+{"question": "La imagen se va y vuelve en mi segunda pantalla", "scenario": "monitor_sin_senal"}
+{"question": "Con el aparato de mano no consigo leer los codigos de las cajas", "scenario": "lector_qr"}
+{"question": "Quiero digitalizar un papel pero el ordenador no reconoce la maquina", "scenario": "escaner_no_detectado"}
+{"question": "Hay albaranes que el programa no consigue leer automaticamente porque salen mal escaneados", "scenario": "ocr_ilegible"}
+{"question": "En el telefono me expulsa de la aplicacion de los conductores todo el rato", "scenario": "app_movil_sesion"}
+{"question": "Estoy en la carretera sin datos y no puedo ensenar mi documentacion en la aplicacion", "scenario": "app_movil_offline"}
+{"question": "Esta manana no se guardo el respaldo de los datos y no hay copia reciente", "scenario": "sql_backup"}
+{"question": "El servidor compartido no deja guardar mas ficheros porque no queda sitio", "scenario": "disco_lleno"}
+{"question": "Las pantallas de nuestro software tardan en cargar cuando hay mucha gente conectada", "scenario": "api_lenta"}
+{"question": "Al entrar en la intranet el navegador dice que la conexion no es segura por un certificado", "scenario": "certificado_caducado"}
+{"question": "Ha dejado de funcionar la pagina de gestion y sale un error del servidor", "scenario": "iis_error_500"}
+{"question": "Levanto el auricular de mi mesa y no suena nada", "scenario": "telefono_ip"}
+{"question": "En la reunion online los companeros no oyen lo que digo", "scenario": "teams_audio"}
+{"question": "La hoja de calculo que me enviaron no deja usar los automatismos", "scenario": "excel_macro"}
+{"question": "No sabemos donde esta un camion, el dispositivo de seguimiento no actualiza su ubicacion", "scenario": "gps_vehiculo"}
+{"question": "No consigo bajar la informacion de conduccion de la tarjeta del chofer", "scenario": "tacografo"}
+{"question": "El programa de proteccion del equipo me quita un ejecutable de la empresa pensando que es un virus", "scenario": "antivirus_bloqueo"}
