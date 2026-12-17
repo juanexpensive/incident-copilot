@@ -41,6 +41,8 @@ OLLAMA_MODEL=qwen3:1.7b docker compose up -d
 curl -X POST localhost:8000/ask -H "content-type: application/json" -d '{"question": "la vpn no conecta desde casa"}'
 ```
 
+On Linux, Ollama must listen on all interfaces (`OLLAMA_HOST=0.0.0.0`) so the container can reach it.
+
 To use Claude instead, set `LLM_PROVIDER=anthropic` and `ANTHROPIC_API_KEY`.
 
 ## Use it from an MCP client
@@ -79,9 +81,11 @@ OLLAMA_MODEL=qwen3:1.7b python -m eval.run_answers
 | qwen3:1.7b | first version | 11/30 (36.7 %) | 0 | 19 |
 | qwen3:1.7b | tells the model that users describe problems in other words | 21/30 (70.0 %) | 0 | 9 |
 
-About 15 seconds per answer on a CPU. In both runs the model never cited an incident that was unrelated to the question: all its failures were cases where it declined to answer even though retrieval had found the right incident. The second prompt was tuned after seeing the first run on the same 30 questions. The 4-billion-parameter qwen3 model was too slow to evaluate on this CPU.
+About 15 seconds per answer on a CPU. Checked strictly (every incident an answer cites must belong to the right scenario), the model never cited a wrong incident in either run: all its failures were cases where it declined to answer even though retrieval had found the right incident. The script prints this stricter count too. The second prompt was tuned after seeing the first run on the same 30 questions. The 4-billion-parameter qwen3 model was too slow to evaluate on this CPU.
 
 Limits to keep in mind: the data is synthetic, the questions were written by the author and there are only 30, and both the embedding model and the prompt were chosen on the same set, so treat the numbers as a baseline and not as a production figure.
+
+Changing `EMBEDDING_MODEL` also needs a matching `EMBEDDING_DIM`, and the existing `incidents` table has to be dropped first (`DROP TABLE incidents`), because the vector size is fixed when the table is created.
 
 ## Tests
 

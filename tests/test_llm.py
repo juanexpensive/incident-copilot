@@ -46,3 +46,22 @@ def test_ollama_unreachable_raises_unavailable(monkeypatch):
 
     with pytest.raises(llm.LLMUnavailable):
         llm.answer("pregunta", [])
+
+
+def test_anthropic_errors_become_unavailable(monkeypatch):
+    settings = llm.get_settings()
+    monkeypatch.setattr(settings, "llm_provider", "anthropic")
+    monkeypatch.setattr(settings, "anthropic_api_key", "key")
+
+    class FailingMessages:
+        def create(self, **kwargs):
+            raise llm.anthropic.APIConnectionError(request=llm.httpx.Request("POST", "http://x"))
+
+    class FailingClient:
+        def __init__(self, api_key):
+            self.messages = FailingMessages()
+
+    monkeypatch.setattr(llm.anthropic, "Anthropic", FailingClient)
+
+    with pytest.raises(llm.LLMUnavailable):
+        llm.answer("pregunta", [])

@@ -36,8 +36,9 @@ def search_incidents(
 
 
 @app.post("/ask")
-def ask(body: AskRequest, session: Session = Depends(get_session)):
-    hits = search(session, body.question, get_settings().top_k)
+def ask(body: AskRequest):
+    with get_session_factory()() as session:
+        hits = search(session, body.question, get_settings().top_k)
     try:
         text = llm.answer(body.question, hits)
     except llm.LLMUnavailable:

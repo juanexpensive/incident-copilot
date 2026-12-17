@@ -34,12 +34,15 @@ def _ask_anthropic(user_message: str) -> str:
     if not settings.anthropic_api_key:
         raise LLMUnavailable("ANTHROPIC_API_KEY is not set")
     client = anthropic.Anthropic(api_key=settings.anthropic_api_key)
-    message = client.messages.create(
-        model=settings.anthropic_model,
-        max_tokens=600,
-        system=SYSTEM_PROMPT,
-        messages=[{"role": "user", "content": user_message}],
-    )
+    try:
+        message = client.messages.create(
+            model=settings.anthropic_model,
+            max_tokens=600,
+            system=SYSTEM_PROMPT,
+            messages=[{"role": "user", "content": user_message}],
+        )
+    except anthropic.APIError as error:
+        raise LLMUnavailable(f"Anthropic request failed: {error}") from error
     return "".join(block.text for block in message.content if block.type == "text")
 
 

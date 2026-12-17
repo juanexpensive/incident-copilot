@@ -19,6 +19,8 @@ def grade(answer: str, hits, expected: str) -> dict:
         "cited": sorted(cited),
         "all_citations_valid": bool(cited) and cited <= set(by_id),
         "cites_correct_scenario": any(by_id[number] == expected for number in valid),
+        "only_correct_citations": bool(cited)
+        and all(by_id.get(number) == expected for number in cited),
     }
 
 
@@ -39,6 +41,10 @@ def main() -> None:
         f"model: {get_settings().ollama_model if get_settings().llm_provider == 'ollama' else get_settings().anthropic_model}"
     )
     print(f"answers citing the right scenario: {correct}/{total} ({correct / total * 100:.1f}%)")
+    strict = sum(row["only_correct_citations"] for row in results)
+    print(
+        f"answers whose citations are all correct: {strict}/{total} ({strict / total * 100:.1f}%)"
+    )
     print(f"answers with only valid citations: {valid}/{total} ({valid / total * 100:.1f}%)")
     print(f"seconds per answer: {(time.time() - started) / total:.1f}")
     with open("eval/answers_report.json", "w", encoding="utf-8") as handle:
